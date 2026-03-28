@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "updated": "2026-03-20",
+  "plugins": [
+    {
+      "name": "opencode-openai-codex-auth",
+      "package": "opencode-openai-codex-auth",
+      "description": "OpenAI Codex authentication provider for OpenCode",
+      "author": "avidware",
+      "tags": ["auth", "openai", "codex"],
+      "trust": "trusted"
+    },
+    {
+      "name": "opencode-copilot-auth",
+      "package": "opencode-copilot-auth",
+      "description": "GitHub Copilot authentication provider for OpenCode",
+      "author": "avidware",
+      "tags": ["auth", "copilot", "github"],
+      "trust": "trusted"
+    },
+    {
+      "name": "@gitlab/opencode-gitlab-auth",
+      "package": "@gitlab/opencode-gitlab-auth",
+      "description": "GitLab authentication provider for OpenCode",
+      "author": "gitlab",
+      "tags": ["auth", "gitlab"],
+      "trust": "verified",
+      "repository": "https://github.com/nicolo-ribaudo/opencode-gitlab-auth"
+    },
+    {
+      "name": "oh-my-opencode",
+      "package": "oh-my-opencode",
+      "description": "Community plugin collection with custom tools and hooks",
+      "tags": ["tools", "community"],
+      "trust": "untrusted"
+    }
+  ],
+  "mcp": [
+    {
+      "name": "filesystem",
+      "description": "Read, write, and manage files and directories on the local filesystem",
+      "author": "modelcontextprotocol",
+      "tags": ["filesystem", "files", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-filesystem",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-filesystem"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "github",
+      "description": "Interact with GitHub repositories, issues, pull requests, and more",
+      "author": "modelcontextprotocol",
+      "tags": ["github", "git", "vcs", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-github",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-github"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "postgres",
+      "description": "Query and manage PostgreSQL databases with read-only access by default",
+      "author": "modelcontextprotocol",
+      "tags": ["database", "postgres", "sql", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-postgres",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-postgres"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "sqlite",
+      "description": "Query and manage SQLite databases",
+      "author": "modelcontextprotocol",
+      "tags": ["database", "sqlite", "sql", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-sqlite",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-sqlite"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "memory",
+      "description": "Knowledge graph-based persistent memory for context across sessions",
+      "author": "modelcontextprotocol",
+      "tags": ["memory", "knowledge-graph", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-memory",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-memory"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "brave-search",
+      "description": "Web and local search using the Brave Search API",
+      "author": "modelcontextprotocol",
+      "tags": ["search", "web", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-brave-search",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-brave-search"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "puppeteer",
+      "description": "Browser automation and web scraping via Puppeteer",
+      "author": "modelcontextprotocol",
+      "tags": ["browser", "scraping", "automation", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-puppeteer",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-puppeteer"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "fetch",
+      "description": "Fetch and convert web content to markdown for LLM consumption",
+      "author": "modelcontextprotocol",
+      "tags": ["fetch", "web", "markdown", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-fetch",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-fetch"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "slack",
+      "description": "Interact with Slack workspaces — channels, messages, users, and reactions",
+      "author": "modelcontextprotocol",
+      "tags": ["slack", "messaging", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-slack",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-slack"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "linear",
+      "description": "Interact with Linear project management — issues, projects, and teams",
+      "author": "modelcontextprotocol",
+      "tags": ["linear", "project-management", "issues"],
+      "trust": "verified",
+      "type": "local",
+      "package": "mcp-linear",
+      "command": ["opencode", "x", "mcp-linear"]
+    },
+    {
+      "name": "sentry",
+      "description": "Query Sentry for error tracking, issues, and performance data",
+      "author": "sentry",
+      "tags": ["sentry", "errors", "monitoring"],
+      "trust": "verified",
+      "type": "local",
+      "package": "@sentry/mcp-server",
+      "command": ["opencode", "x", "@sentry/mcp-server"],
+      "repository": "https://github.com/getsentry/sentry-mcp"
+    },
+    {
+      "name": "context7",
+      "description": "Up-to-date documentation and code examples for any library, pulled directly from source",
+      "author": "upstash",
+      "tags": ["documentation", "docs", "libraries"],
+      "trust": "verified",
+      "type": "local",
+      "package": "@upstash/context7-mcp",
+      "command": ["opencode", "x", "@upstash/context7-mcp"],
+      "homepage": "https://context7.com"
+    },
+    {
+      "name": "firecrawl",
+      "description": "Web scraping, crawling, and content extraction via the Firecrawl API",
+      "author": "firecrawl",
+      "tags": ["scraping", "crawling", "web"],
+      "trust": "verified",
+      "type": "local",
+      "package": "firecrawl-mcp",
+      "command": ["opencode", "x", "firecrawl-mcp"]
+    },
+    {
+      "name": "playwright",
+      "description": "Browser automation and testing via Playwright",
+      "author": "microsoft",
+      "tags": ["browser", "testing", "automation"],
+      "trust": "verified",
+      "type": "local",
+      "package": "@anthropic/mcp-playwright",
+      "command": ["opencode", "x", "@anthropic/mcp-playwright"]
+    },
+    {
+      "name": "sequential-thinking",
+      "description": "Dynamic problem-solving through structured thinking with branching and revision",
+      "author": "modelcontextprotocol",
+      "tags": ["thinking", "reasoning", "official"],
+      "trust": "trusted",
+      "type": "local",
+      "package": "@modelcontextprotocol/server-sequential-thinking",
+      "command": ["opencode", "x", "@modelcontextprotocol/server-sequential-thinking"],
+      "repository": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "figma",
+      "description": "Read and inspect Figma designs — files, components, styles, and layout data",
+      "author": "anthropic",
+      "tags": ["figma", "design", "ui"],
+      "trust": "verified",
+      "type": "local",
+      "package": "@anthropic/figma-mcp",
+      "command": ["opencode", "x", "@anthropic/figma-mcp"],
+      "repository": "https://github.com/anthropics/figma-mcp"
+    },
+    {
+      "name": "atlassian",
+      "description": "Interact with Jira and Confluence — issues, projects, pages, and search",
+      "author": "atlassian",
+      "tags": ["jira", "confluence", "atlassian", "project-management"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.atlassian.com/v1/sse",
+      "repository": "https://github.com/atlassian/atlassian-mcp-server"
+    }
+  ]
+}
