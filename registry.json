@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-03-20",
+  "updated": "2026-04-27",
   "plugins": [
     {
-      "name": "opencode-openai-codex-auth",
-      "package": "opencode-openai-codex-auth",
-      "description": "OpenAI Codex authentication provider for OpenCode",
-      "author": "avidware",
+      "name": "codeform-openai-codex-auth",
+      "package": "codeform-openai-codex-auth",
+      "description": "OpenAI Codex authentication provider for codeform",
+      "author": "codeform",
       "tags": ["auth", "openai", "codex"],
       "trust": "trusted"
     },
     {
-      "name": "opencode-copilot-auth",
-      "package": "opencode-copilot-auth",
-      "description": "GitHub Copilot authentication provider for OpenCode",
-      "author": "avidware",
+      "name": "codeform-copilot-auth",
+      "package": "codeform-copilot-auth",
+      "description": "GitHub Copilot authentication provider for codeform",
+      "author": "codeform",
       "tags": ["auth", "copilot", "github"],
       "trust": "trusted"
     },
     {
-      "name": "@gitlab/opencode-gitlab-auth",
-      "package": "@gitlab/opencode-gitlab-auth",
-      "description": "GitLab authentication provider for OpenCode",
+      "name": "@gitlab/codeform-gitlab-auth",
+      "package": "@gitlab/codeform-gitlab-auth",
+      "description": "GitLab authentication provider for codeform",
       "author": "gitlab",
       "tags": ["auth", "gitlab"],
       "trust": "verified",
-      "repository": "https://github.com/nicolo-ribaudo/opencode-gitlab-auth"
+      "repository": "https://github.com/nicolo-ribaudo/codeform-gitlab-auth"
     },
     {
-      "name": "oh-my-opencode",
-      "package": "oh-my-opencode",
+      "name": "oh-my-codeform",
+      "package": "oh-my-codeform",
       "description": "Community plugin collection with custom tools and hooks",
       "tags": ["tools", "community"],
       "trust": "untrusted"
@@ -44,7 +44,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-filesystem",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-filesystem"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-filesystem"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -55,7 +55,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-github",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-github"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-github"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -66,7 +66,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-postgres",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-postgres"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-postgres"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -77,7 +77,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-sqlite",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-sqlite"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-sqlite"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -88,7 +88,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-memory",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-memory"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-memory"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -99,7 +99,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-brave-search",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-brave-search"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-brave-search"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -110,7 +110,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-puppeteer",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-puppeteer"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-puppeteer"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -121,7 +121,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-fetch",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-fetch"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-fetch"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -132,7 +132,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-slack",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-slack"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-slack"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -143,7 +143,7 @@
       "trust": "verified",
       "type": "local",
       "package": "mcp-linear",
-      "command": ["opencode", "x", "mcp-linear"]
+      "command": ["codeform", "x", "mcp-linear"]
     },
     {
       "name": "sentry",
@@ -153,7 +153,7 @@
       "trust": "verified",
       "type": "local",
       "package": "@sentry/mcp-server",
-      "command": ["opencode", "x", "@sentry/mcp-server"],
+      "command": ["codeform", "x", "@sentry/mcp-server"],
       "repository": "https://github.com/getsentry/sentry-mcp"
     },
     {
@@ -164,7 +164,7 @@
       "trust": "verified",
       "type": "local",
       "package": "@upstash/context7-mcp",
-      "command": ["opencode", "x", "@upstash/context7-mcp"],
+      "command": ["codeform", "x", "@upstash/context7-mcp"],
       "homepage": "https://context7.com"
     },
     {
@@ -175,7 +175,7 @@
       "trust": "verified",
       "type": "local",
       "package": "firecrawl-mcp",
-      "command": ["opencode", "x", "firecrawl-mcp"]
+      "command": ["codeform", "x", "firecrawl-mcp"]
     },
     {
       "name": "playwright",
@@ -185,7 +185,7 @@
       "trust": "verified",
       "type": "local",
       "package": "@anthropic/mcp-playwright",
-      "command": ["opencode", "x", "@anthropic/mcp-playwright"]
+      "command": ["codeform", "x", "@anthropic/mcp-playwright"]
     },
     {
       "name": "sequential-thinking",
@@ -195,7 +195,7 @@
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-sequential-thinking",
-      "command": ["opencode", "x", "@modelcontextprotocol/server-sequential-thinking"],
+      "command": ["codeform", "x", "@modelcontextprotocol/server-sequential-thinking"],
       "repository": "https://github.com/modelcontextprotocol/servers"
     },
     {
@@ -206,7 +206,7 @@
       "trust": "verified",
       "type": "local",
       "package": "@anthropic/figma-mcp",
-      "command": ["opencode", "x", "@anthropic/figma-mcp"],
+      "command": ["codeform", "x", "@anthropic/figma-mcp"],
       "repository": "https://github.com/anthropics/figma-mcp"
     },
     {
