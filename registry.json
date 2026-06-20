@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-04-27",
+  "updated": "2026-06-20",
   "plugins": [
     {
       "name": "codeform-openai-codex-auth",
@@ -28,11 +28,13 @@
       "repository": "https://github.com/nicolo-ribaudo/codeform-gitlab-auth"
     },
     {
-      "name": "oh-my-codeform",
-      "package": "oh-my-codeform",
-      "description": "Community plugin collection with custom tools and hooks",
-      "tags": ["tools", "community"],
-      "trust": "untrusted"
+      "name": "codeform-with-claude",
+      "package": "codeform-with-claude",
+      "description": "Claude Max / Anthropic authentication provider for Codeform",
+      "author": "codeform-ai",
+      "tags": ["auth", "claude", "anthropic"],
+      "trust": "trusted",
+      "repository": "https://www.npmjs.com/package/codeform-with-claude"
     }
   ],
   "mcp": [
