@@ -34,7 +34,8 @@
         "x",
         "@modelcontextprotocol/server-filesystem"
       ],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "untrusted"
     },
     {
       "name": "github",
@@ -69,14 +70,12 @@
         "get_file_contents",
         "get_gist",
         "get_global_security_advisory",
-        "get_job_logs",
         "get_label",
         "get_latest_release",
         "get_me",
         "get_notification_details",
         "get_release_by_tag",
         "get_repository_tree",
-        "get_secret_scanning_alert",
         "get_tag",
         "get_team_members",
         "get_teams",
@@ -97,7 +96,6 @@
         "list_releases",
         "list_repository_collaborators",
         "list_repository_security_advisories",
-        "list_secret_scanning_alerts",
         "list_starred_repositories",
         "projects_get",
         "projects_list",
@@ -139,7 +137,8 @@
         "x",
         "@modelcontextprotocol/server-memory"
       ],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "untrusted"
     },
     {
       "name": "brave-search",
@@ -222,7 +221,8 @@
         "reads": "Reads errors and stack traces",
         "asks": "Asks before it resolves or assigns",
         "cant": "Can't change alert rules"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "context7",
@@ -249,7 +249,8 @@
         "reads": "Reads library docs",
         "asks": "Nothing. It only reads",
         "cant": "Can't see your code"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "firecrawl",
@@ -311,7 +312,8 @@
         "reads": "Reads pages and takes screenshots",
         "asks": "Asks before it clicks, types or submits",
         "cant": "Can't use your Chrome profile"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "sequential-thinking",
@@ -330,7 +332,8 @@
         "x",
         "@modelcontextprotocol/server-sequential-thinking"
       ],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "trusted"
     },
     {
       "name": "atlassian",
@@ -431,7 +434,8 @@
         "reads": "Reads deployments and build logs",
         "asks": "Asks before it changes a project",
         "cant": "Can't delete a project"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "cloudflare",
@@ -454,7 +458,8 @@
         "reads": "Reads Worker logs and metrics",
         "asks": "Nothing. It only reads",
         "cant": "Can't deploy or change settings"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "figma",
@@ -477,7 +482,8 @@
         "reads": "Reads frames, components and variables",
         "asks": "Asks before it writes to a file",
         "cant": "Can't open files you can't open"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "supabase",
@@ -499,7 +505,8 @@
         "reads": "Reads schemas and runs read queries",
         "asks": "Asks before SQL that writes or migrates",
         "cant": "Can't reach projects you don't pick"
-      }
+      },
+      "content": "untrusted"
     },
     {
       "name": "stripe",
@@ -521,7 +528,8 @@
         "reads": "Reads customers, invoices and docs",
         "asks": "Asks before it creates or refunds",
         "cant": "Can't see card numbers"
-      }
+      },
+      "content": "untrusted"
     }
   ]
 }
