@@ -59,12 +59,12 @@
     {
       "name": "linear",
       "description": "Interact with Linear project management — issues, projects, and teams",
-      "author": "modelcontextprotocol",
+      "author": "linear",
       "tags": ["linear", "project-management", "issues"],
       "trust": "verified",
-      "type": "local",
-      "package": "mcp-linear",
-      "command": ["codeform", "x", "mcp-linear"]
+      "type": "remote",
+      "url": "https://mcp.linear.app/mcp",
+      "homepage": "https://linear.app/docs/mcp"
     },
     {
       "name": "sentry",
@@ -127,7 +127,7 @@
       "tags": ["jira", "confluence", "atlassian", "project-management"],
       "trust": "verified",
       "type": "remote",
-      "url": "https://mcp.atlassian.com/v1/sse",
+      "url": "https://mcp.atlassian.com/v2/mcp",
       "repository": "https://github.com/atlassian/atlassian-mcp-server"
     }
   ]
