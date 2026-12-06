@@ -27,24 +27,12 @@
     {
       "name": "github",
       "description": "Interact with GitHub repositories, issues, pull requests, and more",
-      "author": "modelcontextprotocol",
-      "tags": ["github", "git", "vcs", "official"],
-      "trust": "trusted",
-      "type": "local",
-      "package": "@modelcontextprotocol/server-github",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-github"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
-    },
-    {
-      "name": "postgres",
-      "description": "Query and manage PostgreSQL databases with read-only access by default",
-      "author": "modelcontextprotocol",
-      "tags": ["database", "postgres", "sql", "official"],
-      "trust": "trusted",
-      "type": "local",
-      "package": "@modelcontextprotocol/server-postgres",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-postgres"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "author": "github",
+      "tags": ["github", "git", "vcs"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "repository": "https://github.com/github/github-mcp-server"
     },
     {
       "name": "memory",
@@ -59,36 +47,14 @@
     },
     {
       "name": "brave-search",
-      "description": "Web and local search using the Brave Search API",
-      "author": "modelcontextprotocol",
-      "tags": ["search", "web", "official"],
-      "trust": "trusted",
+      "description": "Web, local, image, video and news search using the Brave Search API",
+      "author": "brave",
+      "tags": ["search", "web"],
+      "trust": "verified",
       "type": "local",
-      "package": "@modelcontextprotocol/server-brave-search",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-brave-search"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
-    },
-    {
-      "name": "puppeteer",
-      "description": "Browser automation and web scraping via Puppeteer",
-      "author": "modelcontextprotocol",
-      "tags": ["browser", "scraping", "automation", "official"],
-      "trust": "trusted",
-      "type": "local",
-      "package": "@modelcontextprotocol/server-puppeteer",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-puppeteer"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
-    },
-    {
-      "name": "slack",
-      "description": "Interact with Slack workspaces — channels, messages, users, and reactions",
-      "author": "modelcontextprotocol",
-      "tags": ["slack", "messaging", "official"],
-      "trust": "trusted",
-      "type": "local",
-      "package": "@modelcontextprotocol/server-slack",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-slack"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "package": "@brave/brave-search-mcp-server",
+      "command": ["codeform", "x", "@brave/brave-search-mcp-server"],
+      "repository": "https://github.com/brave/brave-search-mcp-server"
     },
     {
       "name": "linear",
