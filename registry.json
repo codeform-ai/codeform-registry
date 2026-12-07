@@ -1,13 +1,17 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "plugins": [
     {
       "name": "codeform-with-claude",
       "package": "codeform-with-claude",
       "description": "Claude Max / Anthropic authentication provider for Codeform",
       "author": "codeform-ai",
-      "tags": ["auth", "claude", "anthropic"],
+      "tags": [
+        "auth",
+        "claude",
+        "anthropic"
+      ],
       "trust": "trusted",
       "repository": "https://www.npmjs.com/package/codeform-with-claude"
     }
@@ -17,118 +21,515 @@
       "name": "filesystem",
       "description": "Read, write, and manage files and directories on the local filesystem",
       "author": "modelcontextprotocol",
-      "tags": ["filesystem", "files", "official"],
+      "tags": [
+        "filesystem",
+        "files",
+        "official"
+      ],
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-filesystem",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-filesystem"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "command": [
+        "codeform",
+        "x",
+        "@modelcontextprotocol/server-filesystem"
+      ],
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "untrusted"
     },
     {
       "name": "github",
-      "description": "Interact with GitHub repositories, issues, pull requests, and more",
+      "description": "Repos, issues and pull requests.",
       "author": "github",
-      "tags": ["github", "git", "vcs"],
+      "tags": [
+        "github",
+        "git",
+        "code",
+        "pr",
+        "pull request",
+        "issues",
+        "repos"
+      ],
       "trust": "verified",
       "type": "remote",
       "url": "https://api.githubcopilot.com/mcp/",
-      "repository": "https://github.com/github/github-mcp-server"
+      "repository": "https://github.com/github/github-mcp-server",
+      "category": "dev",
+      "setup": "token",
+      "vendor": "GitHub",
+      "reads": [
+        "actions_get",
+        "actions_list",
+        "custom_properties_read",
+        "get_code_quality_finding",
+        "get_code_scanning_alert",
+        "get_commit",
+        "get_dependabot_alert",
+        "get_discussion",
+        "get_discussion_comments",
+        "get_file_contents",
+        "get_gist",
+        "get_global_security_advisory",
+        "get_label",
+        "get_latest_release",
+        "get_me",
+        "get_notification_details",
+        "get_release_by_tag",
+        "get_repository_tree",
+        "get_tag",
+        "get_team_members",
+        "get_teams",
+        "issue_read",
+        "list_code_quality_findings",
+        "list_code_scanning_alerts",
+        "list_commits",
+        "list_dependabot_alerts",
+        "list_discussion_categories",
+        "list_discussions",
+        "list_gists",
+        "list_global_security_advisories",
+        "list_issue_fields",
+        "list_issue_types",
+        "list_label",
+        "list_notifications",
+        "list_org_repository_security_advisories",
+        "list_releases",
+        "list_repository_collaborators",
+        "list_repository_security_advisories",
+        "list_starred_repositories",
+        "projects_get",
+        "projects_list",
+        "pull_request_read",
+        "repository_ruleset_read",
+        "search_commits",
+        "search_orgs",
+        "search_repositories",
+        "search_users"
+      ],
+      "content": "untrusted",
+      "secrets": [
+        {
+          "name": "GITHUB_PERSONAL_ACCESS_TOKEN",
+          "label": "Personal access token",
+          "url": "https://github.com/settings/personal-access-tokens/new"
+        }
+      ],
+      "capabilities": {
+        "reads": "Reads repos, issues and pull requests",
+        "asks": "Asks before it comments, opens or merges",
+        "cant": "Can't reach repos your token can't"
+      }
     },
     {
       "name": "memory",
       "description": "Knowledge graph-based persistent memory for context across sessions",
       "author": "modelcontextprotocol",
-      "tags": ["memory", "knowledge-graph", "official"],
+      "tags": [
+        "memory",
+        "knowledge-graph",
+        "official"
+      ],
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-memory",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-memory"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "command": [
+        "codeform",
+        "x",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "untrusted"
     },
     {
       "name": "brave-search",
-      "description": "Web, local, image, video and news search using the Brave Search API",
+      "description": "Web search on your own API key.",
       "author": "brave",
-      "tags": ["search", "web"],
+      "tags": [
+        "search",
+        "web"
+      ],
       "trust": "verified",
       "type": "local",
       "package": "@brave/brave-search-mcp-server",
-      "command": ["codeform", "x", "@brave/brave-search-mcp-server"],
-      "repository": "https://github.com/brave/brave-search-mcp-server"
+      "command": [
+        "codeform",
+        "x",
+        "@brave/brave-search-mcp-server"
+      ],
+      "repository": "https://github.com/brave/brave-search-mcp-server",
+      "category": "search",
+      "setup": "token",
+      "vendor": "Brave",
+      "content": "untrusted",
+      "secrets": [
+        {
+          "name": "BRAVE_API_KEY",
+          "label": "API key",
+          "url": "https://api-dashboard.search.brave.com/app/keys"
+        }
+      ],
+      "capabilities": {
+        "reads": "Searches the web",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't see your browsing"
+      }
     },
     {
       "name": "linear",
-      "description": "Interact with Linear project management — issues, projects, and teams",
+      "description": "Issues, projects and cycles.",
       "author": "linear",
-      "tags": ["linear", "project-management", "issues"],
+      "tags": [
+        "linear",
+        "issues",
+        "tickets",
+        "sprint",
+        "project"
+      ],
       "trust": "verified",
       "type": "remote",
       "url": "https://mcp.linear.app/mcp",
-      "homepage": "https://linear.app/docs/mcp"
+      "homepage": "https://linear.app/docs/mcp",
+      "category": "productivity",
+      "setup": "oauth",
+      "vendor": "Linear",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads issues, projects and comments",
+        "asks": "Asks before it creates or edits",
+        "cant": "Can't delete anything"
+      }
     },
     {
       "name": "sentry",
-      "description": "Query Sentry for error tracking, issues, and performance data",
+      "description": "Errors, issues and releases.",
       "author": "sentry",
-      "tags": ["sentry", "errors", "monitoring"],
+      "tags": [
+        "sentry",
+        "errors",
+        "monitoring",
+        "crash",
+        "issues"
+      ],
       "trust": "verified",
-      "type": "local",
-      "package": "@sentry/mcp-server",
-      "command": ["codeform", "x", "@sentry/mcp-server"],
-      "repository": "https://github.com/getsentry/sentry-mcp"
+      "type": "remote",
+      "repository": "https://github.com/getsentry/sentry-mcp",
+      "category": "dev",
+      "setup": "oauth",
+      "vendor": "Sentry",
+      "url": "https://mcp.sentry.dev/mcp",
+      "capabilities": {
+        "reads": "Reads errors and stack traces",
+        "asks": "Asks before it resolves or assigns",
+        "cant": "Can't change alert rules"
+      },
+      "content": "untrusted"
     },
     {
       "name": "context7",
-      "description": "Up-to-date documentation and code examples for any library, pulled directly from source",
+      "description": "Current docs for the libraries you use.",
       "author": "upstash",
-      "tags": ["documentation", "docs", "libraries"],
+      "tags": [
+        "docs",
+        "documentation",
+        "libraries"
+      ],
       "trust": "verified",
       "type": "local",
       "package": "@upstash/context7-mcp",
-      "command": ["codeform", "x", "@upstash/context7-mcp"],
-      "homepage": "https://context7.com"
+      "command": [
+        "codeform",
+        "x",
+        "@upstash/context7-mcp"
+      ],
+      "homepage": "https://context7.com",
+      "category": "search",
+      "setup": "none",
+      "vendor": "Upstash",
+      "capabilities": {
+        "reads": "Reads library docs",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't see your code"
+      },
+      "content": "untrusted"
     },
     {
       "name": "firecrawl",
-      "description": "Web scraping, crawling, and content extraction via the Firecrawl API",
+      "description": "Scrapes and crawls web pages.",
       "author": "firecrawl",
-      "tags": ["scraping", "crawling", "web"],
+      "tags": [
+        "scrape",
+        "crawl",
+        "web"
+      ],
       "trust": "verified",
       "type": "local",
       "package": "firecrawl-mcp",
-      "command": ["codeform", "x", "firecrawl-mcp"]
+      "command": [
+        "codeform",
+        "x",
+        "firecrawl-mcp"
+      ],
+      "category": "browser",
+      "setup": "token",
+      "vendor": "Firecrawl",
+      "content": "untrusted",
+      "secrets": [
+        {
+          "name": "FIRECRAWL_API_KEY",
+          "label": "API key",
+          "url": "https://www.firecrawl.dev/app/api-keys"
+        }
+      ],
+      "capabilities": {
+        "reads": "Reads and crawls public pages",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't sign in to sites"
+      }
     },
     {
       "name": "playwright",
-      "description": "Browser automation and testing via Playwright",
+      "description": "Drives a real browser on this Mac.",
       "author": "microsoft",
-      "tags": ["browser", "testing", "automation"],
+      "tags": [
+        "browser",
+        "testing",
+        "e2e",
+        "automation"
+      ],
       "trust": "verified",
       "type": "local",
       "package": "@playwright/mcp",
-      "command": ["codeform", "x", "@playwright/mcp"],
-      "repository": "https://github.com/microsoft/playwright-mcp"
+      "command": [
+        "codeform",
+        "x",
+        "@playwright/mcp"
+      ],
+      "repository": "https://github.com/microsoft/playwright-mcp",
+      "category": "browser",
+      "setup": "none",
+      "vendor": "Microsoft",
+      "capabilities": {
+        "reads": "Reads pages and takes screenshots",
+        "asks": "Asks before it clicks, types or submits",
+        "cant": "Can't use your Chrome profile"
+      },
+      "content": "untrusted"
     },
     {
       "name": "sequential-thinking",
       "description": "Dynamic problem-solving through structured thinking with branching and revision",
       "author": "modelcontextprotocol",
-      "tags": ["thinking", "reasoning", "official"],
+      "tags": [
+        "thinking",
+        "reasoning",
+        "official"
+      ],
       "trust": "trusted",
       "type": "local",
       "package": "@modelcontextprotocol/server-sequential-thinking",
-      "command": ["codeform", "x", "@modelcontextprotocol/server-sequential-thinking"],
-      "repository": "https://github.com/modelcontextprotocol/servers"
+      "command": [
+        "codeform",
+        "x",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "repository": "https://github.com/modelcontextprotocol/servers",
+      "content": "trusted"
     },
     {
       "name": "atlassian",
-      "description": "Interact with Jira and Confluence — issues, projects, pages, and search",
+      "description": "Jira issues and Confluence pages.",
       "author": "atlassian",
-      "tags": ["jira", "confluence", "atlassian", "project-management"],
+      "tags": [
+        "jira",
+        "confluence",
+        "atlassian",
+        "issues",
+        "tickets",
+        "wiki"
+      ],
       "trust": "verified",
       "type": "remote",
       "url": "https://mcp.atlassian.com/v2/mcp",
-      "repository": "https://github.com/atlassian/atlassian-mcp-server"
+      "repository": "https://github.com/atlassian/atlassian-mcp-server",
+      "category": "productivity",
+      "setup": "oauth",
+      "vendor": "Atlassian",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads issues and pages",
+        "asks": "Asks before it creates or moves an issue",
+        "cant": "Can't change project settings"
+      }
+    },
+    {
+      "name": "google",
+      "description": "Gmail, Drive, Docs, Sheets and Calendar as one connector.",
+      "author": "google",
+      "tags": [
+        "google",
+        "gmail",
+        "drive",
+        "docs",
+        "sheets",
+        "calendar",
+        "mail",
+        "email",
+        "official"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "homepage": "https://developers.google.com/workspace/guides/mcp",
+      "category": "productivity",
+      "setup": "client",
+      "vendor": "Google",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads files and events, and mail once ticked",
+        "asks": "Asks before it edits or books",
+        "cant": "Can't send mail or delete files"
+      }
+    },
+    {
+      "name": "notion",
+      "description": "Pages and databases in your workspace.",
+      "author": "notion",
+      "tags": [
+        "notion",
+        "docs",
+        "wiki",
+        "pages",
+        "notes"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.notion.com/mcp",
+      "homepage": "https://developers.notion.com/guides/mcp/overview",
+      "category": "productivity",
+      "setup": "oauth",
+      "vendor": "Notion",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads pages and databases",
+        "asks": "Asks before it edits or adds a page",
+        "cant": "Can't change who a page is shared with"
+      }
+    },
+    {
+      "name": "vercel",
+      "description": "Deployments, build logs and projects.",
+      "author": "vercel",
+      "tags": [
+        "vercel",
+        "deploy",
+        "hosting",
+        "logs"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.vercel.com",
+      "category": "dev",
+      "setup": "oauth",
+      "vendor": "Vercel",
+      "capabilities": {
+        "reads": "Reads deployments and build logs",
+        "asks": "Asks before it changes a project",
+        "cant": "Can't delete a project"
+      },
+      "content": "untrusted"
+    },
+    {
+      "name": "cloudflare",
+      "description": "Worker logs and analytics.",
+      "author": "cloudflare",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "logs",
+        "observability",
+        "deploy"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://observability.mcp.cloudflare.com/mcp",
+      "category": "dev",
+      "setup": "oauth",
+      "vendor": "Cloudflare",
+      "capabilities": {
+        "reads": "Reads Worker logs and metrics",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't deploy or change settings"
+      },
+      "content": "untrusted"
+    },
+    {
+      "name": "figma",
+      "description": "Frames, components and variables from your files.",
+      "author": "figma",
+      "tags": [
+        "figma",
+        "design",
+        "ui",
+        "frames"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.figma.com/mcp",
+      "homepage": "https://developers.figma.com/docs/figma-mcp-server/",
+      "category": "design",
+      "setup": "oauth",
+      "vendor": "Figma",
+      "capabilities": {
+        "reads": "Reads frames, components and variables",
+        "asks": "Asks before it writes to a file",
+        "cant": "Can't open files you can't open"
+      },
+      "content": "untrusted"
+    },
+    {
+      "name": "supabase",
+      "description": "Postgres, auth and storage projects.",
+      "author": "supabase",
+      "tags": [
+        "supabase",
+        "database",
+        "postgres",
+        "sql"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.supabase.com/mcp",
+      "category": "data",
+      "setup": "oauth",
+      "vendor": "Supabase",
+      "capabilities": {
+        "reads": "Reads schemas and runs read queries",
+        "asks": "Asks before SQL that writes or migrates",
+        "cant": "Can't reach projects you don't pick"
+      },
+      "content": "untrusted"
+    },
+    {
+      "name": "stripe",
+      "description": "Customers, payments and Stripe docs.",
+      "author": "stripe",
+      "tags": [
+        "stripe",
+        "payments",
+        "billing",
+        "invoices"
+      ],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.stripe.com",
+      "category": "data",
+      "setup": "oauth",
+      "vendor": "Stripe",
+      "capabilities": {
+        "reads": "Reads customers, invoices and docs",
+        "asks": "Asks before it creates or refunds",
+        "cant": "Can't see card numbers"
+      },
+      "content": "untrusted"
     }
   ]
 }
