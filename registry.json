@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "plugins": [
     {
       "name": "codeform-with-claude",
@@ -222,6 +222,12 @@
         "asks": "Asks before it resolves or assigns",
         "cant": "Can't change alert rules"
       },
+      "reads": [
+        "find_organizations",
+        "get_sentry_mcp_info",
+        "search_docs",
+        "whoami"
+      ],
       "content": "untrusted"
     },
     {
@@ -407,6 +413,15 @@
       "category": "productivity",
       "setup": "oauth",
       "vendor": "Notion",
+      "reads": [
+        "notion-get-groups",
+        "notion-get-self",
+        "notion-get-teams",
+        "notion-get-tool-access",
+        "notion-get-users",
+        "notion-list-pages",
+        "notion-query-meeting-notes"
+      ],
       "content": "untrusted",
       "capabilities": {
         "reads": "Reads pages and databases",
@@ -530,6 +545,101 @@
         "cant": "Can't see card numbers"
       },
       "content": "untrusted"
+    },
+    {
+      "name": "datadog",
+      "description": "Logs, metrics, traces and monitors.",
+      "author": "datadog",
+      "tags": ["datadog", "logs", "metrics", "traces", "monitoring", "observability", "incidents"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.datadoghq.com/v1/mcp",
+      "homepage": "https://docs.datadoghq.com/mcp_server/setup/",
+      "category": "dev",
+      "setup": "oauth",
+      "vendor": "Datadog",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads logs, metrics, traces and monitors",
+        "asks": "Asks before it runs code, or writes or deletes anything",
+        "cant": "Can't reach an org outside Datadog's US1 site"
+      }
+    },
+    {
+      "name": "posthog",
+      "description": "Product analytics, errors, flags and replays.",
+      "author": "posthog",
+      "tags": ["posthog", "analytics", "insights", "feature flags", "experiments", "errors", "replay"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.posthog.com/mcp",
+      "homepage": "https://posthog.com/docs/model-context-protocol",
+      "category": "data",
+      "setup": "oauth",
+      "vendor": "PostHog",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads insights, errors, flags and replays",
+        "asks": "Asks before it creates or changes anything",
+        "cant": "Can't reach projects you don't pick at sign-in"
+      }
+    },
+    {
+      "name": "neon",
+      "description": "Serverless Postgres projects and branches.",
+      "author": "neon",
+      "tags": ["neon", "database", "postgres", "sql", "branches"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://mcp.neon.tech/mcp",
+      "homepage": "https://neon.com/docs/ai/neon-mcp-server",
+      "category": "data",
+      "setup": "oauth",
+      "vendor": "Neon",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads projects, schemas and, by default, connection strings and role passwords",
+        "asks": "Asks before it runs SQL or changes a project",
+        "cant": "Can't write or show secrets once you pick read-only at sign-in"
+      }
+    },
+    {
+      "name": "aws-knowledge",
+      "description": "AWS docs, API references and regional availability.",
+      "author": "aws",
+      "tags": ["aws", "amazon", "docs", "documentation", "cloud", "cloudformation", "cdk"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://knowledge-mcp.global.api.aws",
+      "homepage": "https://awslabs.github.io/mcp/servers/aws-knowledge-mcp-server",
+      "category": "search",
+      "setup": "none",
+      "vendor": "AWS",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads AWS docs and regional availability",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't reach your AWS account"
+      }
+    },
+    {
+      "name": "microsoft-learn",
+      "description": "Microsoft's docs and code samples.",
+      "author": "microsoft",
+      "tags": ["microsoft", "azure", "dotnet", "docs", "documentation", "learn"],
+      "trust": "verified",
+      "type": "remote",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "homepage": "https://learn.microsoft.com/en-us/training/support/mcp",
+      "category": "search",
+      "setup": "none",
+      "vendor": "Microsoft",
+      "content": "untrusted",
+      "capabilities": {
+        "reads": "Reads Microsoft Learn docs and code samples",
+        "asks": "Nothing. It only reads",
+        "cant": "Can't see training or profile data"
+      }
     }
   ]
 }
