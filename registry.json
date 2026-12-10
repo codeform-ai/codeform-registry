@@ -679,39 +679,5 @@
       "trust": "verified"
     }
   ],
-  "agents": [
-    {
-      "name": "root-cause-analyst",
-      "title": "Root cause analyst",
-      "description": "Investigates a failure from the evidence. Gathers logs and errors, tests one hypothesis at a time, and reports the cause with a fix path.",
-      "publisher": "SuperClaude Framework Contributors",
-      "homepage": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "repository": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "licence": "MIT",
-      "source": {
-        "repo": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-        "path": "src/superclaude/agents/root-cause-analyst.md",
-        "commit": "ad307ed7640ea8a70a973a97343a766afe711154"
-      },
-      "hash": "3aef640cdbfdf73c024587c66a26e1738995b5cf60b56bce008f3c74d0e14dcc",
-      "trust": "verified"
-    },
-    {
-      "name": "requirements-analyst",
-      "title": "Requirements analyst",
-      "description": "Turns a vague idea into a spec. Asks why before how, then writes requirements, scope and acceptance criteria.",
-      "publisher": "SuperClaude Framework Contributors",
-      "homepage": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "repository": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "licence": "MIT",
-      "source": {
-        "repo": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-        "path": "src/superclaude/agents/requirements-analyst.md",
-        "commit": "ad307ed7640ea8a70a973a97343a766afe711154"
-      },
-      "hash": "696ef1da2837d8646186ef921ae8ca60f16c9ab93abcc87ad57f557936b782e9",
-      "category": "planning",
-      "trust": "verified"
-    }
-  ]
+  "agents": []
 }
