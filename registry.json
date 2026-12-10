@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "plugins": [
     {
       "name": "codeform-with-claude",
@@ -531,5 +531,153 @@
       },
       "content": "untrusted"
     }
-  ]
+  ],
+  "skills": [
+    {
+      "name": "writing-plans",
+      "title": "Writing plans",
+      "description": "Turns a spec into a step-by-step implementation plan before any code is written. Each task names its files, interfaces and tests.",
+      "publisher": "Jesse Vincent",
+      "homepage": "https://github.com/obra/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "licence": "MIT",
+      "source": {
+        "repo": "https://github.com/obra/superpowers",
+        "path": "skills/writing-plans",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "hash": "1bb69e9a3a19932daa41514e9b592f30647c9fc2fdee86cfd3a28e96a1199c16",
+      "scripts": false,
+      "category": "workflow",
+      "trust": "verified"
+    },
+    {
+      "name": "verification-before-completion",
+      "title": "Verification before completion",
+      "description": "Makes the agent run the command that proves a claim before it says work is done, fixed or passing.",
+      "publisher": "Jesse Vincent",
+      "homepage": "https://github.com/obra/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "licence": "MIT",
+      "source": {
+        "repo": "https://github.com/obra/superpowers",
+        "path": "skills/verification-before-completion",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "hash": "7ae5df5694cf8e59aeedee71ad8a6b1e93892a4963f25f93ace13e102d5454a7",
+      "scripts": false,
+      "category": "workflow",
+      "trust": "verified"
+    },
+    {
+      "name": "test-driven-development",
+      "title": "Test-driven development",
+      "description": "Red, green, refactor. The agent writes a failing test first, watches it fail, then writes the least code that passes.",
+      "publisher": "Jesse Vincent",
+      "homepage": "https://github.com/obra/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "licence": "MIT",
+      "source": {
+        "repo": "https://github.com/obra/superpowers",
+        "path": "skills/test-driven-development",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "hash": "6fee3f1855272c1b33120f493e4274a22d206eb4ecfe7dd180d72681440d0f8c",
+      "scripts": false,
+      "category": "testing",
+      "trust": "verified"
+    },
+    {
+      "name": "systematic-debugging",
+      "title": "Systematic debugging",
+      "description": "Four phases for any bug or failing test. Find the root cause, compare with working code, test one hypothesis, then fix it with a test.",
+      "publisher": "Jesse Vincent",
+      "homepage": "https://github.com/obra/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "licence": "MIT",
+      "source": {
+        "repo": "https://github.com/obra/superpowers",
+        "path": "skills/systematic-debugging",
+        "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "hash": "9db15f3b2695d61bfe4eda1d0399ee1850e9ec5348dac951b05343667e07c768",
+      "scripts": true,
+      "category": "workflow",
+      "trust": "verified"
+    },
+    {
+      "name": "webapp-testing",
+      "title": "Web app testing",
+      "description": "Tests a local web app with Playwright. Starts the dev server, drives the page, and reads screenshots and console logs.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/skills",
+      "repository": "https://github.com/anthropics/skills",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/skills",
+        "path": "skills/webapp-testing",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+      },
+      "hash": "0b2fd45f1e8b1a48829b4c10ed3ec38d67309a9997f92fd971e5a42cbb41b2ef",
+      "scripts": true,
+      "category": "testing",
+      "trust": "verified"
+    },
+    {
+      "name": "frontend-design",
+      "title": "Frontend design",
+      "description": "Design direction for new or reworked UI. Picks a palette, type and layout for the brief, and steers away from templated defaults.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/skills",
+      "repository": "https://github.com/anthropics/skills",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/skills",
+        "path": "skills/frontend-design",
+        "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+      },
+      "hash": "897580988957672e5c5620ae2752aad18b099855e17e917fe7e7415eca86643c",
+      "scripts": true,
+      "category": "design",
+      "trust": "verified"
+    },
+    {
+      "name": "code-review",
+      "title": "Code review",
+      "description": "Sentry's code review checklist. Runtime errors, performance, side effects, compatibility, security and test coverage, with feedback that's actionable.",
+      "publisher": "Sentry",
+      "homepage": "https://github.com/getsentry/skills",
+      "repository": "https://github.com/getsentry/skills",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/getsentry/skills",
+        "path": "skills/code-review",
+        "commit": "a582c51ee29d0f35e6ac321340796f77d43da733"
+      },
+      "hash": "25ebe5ee169a9a9ccf897c2b495a0f82e18ff294f5599a3f1714ad72fc096902",
+      "scripts": false,
+      "category": "review",
+      "trust": "verified"
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "title": "Postgres best practices",
+      "description": "Supabase's Postgres rules for schema, indexes, RLS, migrations, locking and query plans. Works for Postgres anywhere.",
+      "publisher": "Supabase",
+      "homepage": "https://github.com/supabase/agent-skills",
+      "repository": "https://github.com/supabase/agent-skills",
+      "licence": "MIT",
+      "source": {
+        "repo": "https://github.com/supabase/agent-skills",
+        "path": "skills/supabase-postgres-best-practices",
+        "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+      },
+      "hash": "0f2a737498dc84cf915e921ced293c59a0eb4e1e221b1d1007974c94c6f48e36",
+      "scripts": false,
+      "connector": "supabase",
+      "category": "data",
+      "trust": "verified"
+    }
+  ],
+  "agents": []
 }
