@@ -549,7 +549,7 @@
       "hash": "1bb69e9a3a19932daa41514e9b592f30647c9fc2fdee86cfd3a28e96a1199c16",
       "scripts": false,
       "category": "workflow",
-      "trust": "trusted"
+      "trust": "verified"
     },
     {
       "name": "verification-before-completion",
@@ -567,7 +567,7 @@
       "hash": "7ae5df5694cf8e59aeedee71ad8a6b1e93892a4963f25f93ace13e102d5454a7",
       "scripts": false,
       "category": "workflow",
-      "trust": "trusted"
+      "trust": "verified"
     },
     {
       "name": "test-driven-development",
@@ -585,7 +585,7 @@
       "hash": "6fee3f1855272c1b33120f493e4274a22d206eb4ecfe7dd180d72681440d0f8c",
       "scripts": false,
       "category": "testing",
-      "trust": "trusted"
+      "trust": "verified"
     },
     {
       "name": "systematic-debugging",
@@ -603,7 +603,7 @@
       "hash": "9db15f3b2695d61bfe4eda1d0399ee1850e9ec5348dac951b05343667e07c768",
       "scripts": true,
       "category": "workflow",
-      "trust": "trusted"
+      "trust": "verified"
     },
     {
       "name": "webapp-testing",
@@ -694,7 +694,7 @@
         "commit": "ad307ed7640ea8a70a973a97343a766afe711154"
       },
       "hash": "3aef640cdbfdf73c024587c66a26e1738995b5cf60b56bce008f3c74d0e14dcc",
-      "trust": "trusted"
+      "trust": "verified"
     },
     {
       "name": "requirements-analyst",
@@ -711,7 +711,7 @@
       },
       "hash": "696ef1da2837d8646186ef921ae8ca60f16c9ab93abcc87ad57f557936b782e9",
       "category": "planning",
-      "trust": "trusted"
+      "trust": "verified"
     }
   ]
 }
