@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-24",
   "plugins": [
     {
       "name": "codeform-with-claude",
@@ -679,5 +679,108 @@
       "trust": "verified"
     }
   ],
-  "agents": []
+  "agents": [
+    {
+      "name": "code-reviewer",
+      "title": "Code reviewer",
+      "description": "Reviews a diff against the project's own rules and looks for real bugs. Reports only what it's at least 80% sure of.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/code-reviewer.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "019395c3ce457460115cc703e2f4a86fed4bbe560dc58355051c4d877155d366",
+      "category": "review",
+      "trust": "verified"
+    },
+    {
+      "name": "silent-failure-hunter",
+      "title": "Silent failure hunter",
+      "description": "Reads error handling for swallowed errors, vague messages and fallbacks that hide a problem.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/silent-failure-hunter.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "fa9b0daec5a267e7e66435cc48b3328301fc9f70c3af259fe248881327a1babc",
+      "category": "review",
+      "trust": "verified"
+    },
+    {
+      "name": "pr-test-analyzer",
+      "title": "Test coverage analyst",
+      "description": "Checks whether a pull request's tests cover what it changed, and rates each gap by what it could let through.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/pr-test-analyzer.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "fcb1cde9ba7b21694b508766a8d6a79bc91bed9982f828f816210059934f46b4",
+      "category": "testing",
+      "trust": "verified"
+    },
+    {
+      "name": "comment-analyzer",
+      "title": "Comment analyst",
+      "description": "Checks code comments against the code they describe, and finds ones that are wrong, stale or say nothing.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/comment-analyzer.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "4a9c1f2eb8234a4b9231983e75739663d512e1aed242388964a165a719b84698",
+      "category": "docs",
+      "trust": "verified"
+    },
+    {
+      "name": "type-design-analyzer",
+      "title": "Type design analyst",
+      "description": "Rates new types on what they guarantee, how clearly they say it and how well they enforce it.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/type-design-analyzer.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "c1cf67843d3c4fd27ddf6b24aa92521414b16c01610e7f7e87212c7b8681198d",
+      "category": "review",
+      "trust": "verified"
+    },
+    {
+      "name": "code-simplifier",
+      "title": "Code simplifier",
+      "description": "Rewrites recently changed code to be clearer without changing what it does. It edits files.",
+      "publisher": "Anthropic",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pr-review-toolkit",
+      "repository": "https://github.com/anthropics/claude-plugins-official",
+      "licence": "Apache-2.0",
+      "source": {
+        "repo": "https://github.com/anthropics/claude-plugins-official",
+        "path": "plugins/pr-review-toolkit/agents/code-simplifier.md",
+        "commit": "4e594c24ccc40b701c7e2966896132f353cb8503"
+      },
+      "hash": "976ddb22b84bc5a714216531a75db5e73169554add6b953442beeedb49b56891",
+      "category": "review",
+      "trust": "verified"
+    }
+  ]
 }
